@@ -5,3 +5,4 @@
 - Router uses agnostic transport mechanism
 - Web GUI
 - Custom filters
+- Automated authentication

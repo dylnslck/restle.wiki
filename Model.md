@@ -35,6 +35,7 @@ app.model('user').find({
   page: { offset: 20, limit: 40 },
   sort: { name: 'asc', age: 'desc' },
   fields: { password: false },
+  include: { pets: false }
   filter: {
     age: { $gt: 20, $lte: 10 },
     name: { $in: [ 'Billy', 'Bob' ] },
@@ -45,7 +46,22 @@ app.model('user').find({
 });
 ```
 
-TODO: Describe the options object.
+The `options` argument allows for pagination, sorting, sparse fieldsets, filtering,
+and related resource inclusion. These data fetching mechanisms are defined in the
+[JSON API specification](http://jsonapi.org/format/#fetching).
+
+The following operators are allowed by filtering:
+
+1. **$gt** - greater than
+2. **$gte** - greater or equal than
+3. **$lt** - less than
+4. **$lte** - less or equal than
+5. **$eq** - equal to
+6. **$neq** - not equal to
+7. **$in** - includes
+
+The omission of an operator, such as the `username` filter in the example above,
+assumes that the `$eq` operator should be invoked.
 
 ### .findResource(id) -> Resource `async`
 

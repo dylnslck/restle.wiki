@@ -12,7 +12,7 @@ app.model('user').findResource('1234').then(user => {
 
 ## API
 
-### .fetch(relationship) -> (Resource|ResourceArray)
+### .fetch(relationship) -> (Resource|ResourceArray) `async`
 
 Returns the resource(s) related to the resource. If the relationship's multiplicity
 is `many`, it will return a ResourceArray, and if the relationship's multiplicity

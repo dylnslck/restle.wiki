@@ -12,18 +12,18 @@ app.model('user').findResource('1234').then(user => {
 
 ## API
 
-### .get(relationship) -> (Resource|ResourceArray)
+### .fetch(relationship) -> (Resource|ResourceArray)
 
 Returns the resource(s) related to the resource. If the relationship's multiplicity
 is `many`, it will return a ResourceArray, and if the relationship's multiplicity
 is `one`, it will return a Resource.
 
 ```js
-user.get('pets').then(pets => {
+user.fetch('pets').then(pets => {
   // ResourceArray
 });
 
-user.get('company').then(company => {
+user.fetch('company').then(company => {
   // Resource
 });
 ```

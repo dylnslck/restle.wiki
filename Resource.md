@@ -50,7 +50,11 @@ Updates and persists the resource. The `data` object must be a flattened
 JSON with attributes and relationships, which are represented by ids.
 
 ```js
-user.update({ name: 'Billy' }).then(billy => {
+user.update({
+  name: 'Billy',
+  pets: [ '3', '5' ],
+  company: '2',
+}).then(billy => {
   // Resource
 });
 ```

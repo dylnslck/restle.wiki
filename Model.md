@@ -63,6 +63,10 @@ The following operators are allowed by filtering:
 The omission of an operator, such as the `username` filter in the example above,
 assumes that the `$eq` operator should be invoked.
 
+### .findOne(options) -> Resource
+
+Returns the first object found matching the options criteria. This is identical to `find` but extracts the first resource.
+
 ### .findResource(id) -> Resource `async`
 
 Finds a single resource that is identified by `id`.

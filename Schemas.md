@@ -1,6 +1,8 @@
 # Schemas
 Schemas define the data model for the API. They were designed so that the API follows the [JSON API Specification v1.0](http://jsonapi.org/format/1.0/). There is a [complete example](#example) at the end of this document.
 
+TODO: heterogenous types: '*', 'type1 type2 [*]'.
+
 Here is a simple example of a `store` schema and an `item` schema:
 ```js
 const schemas = {
